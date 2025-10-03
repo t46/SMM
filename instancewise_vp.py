@@ -19,7 +19,7 @@ if __name__ == '__main__':
     p.add_argument('--network', choices=["resnet18", "resnet50", "ViT_B32"], default="resnet18")
     p.add_argument('--seed', type=int, default=0)
     p.add_argument('--dataset',
-                   choices=["cifar10", "cifar100", "gtsrb", "svhn"], default="cifar10")
+                   choices=["cifar10", "cifar100", "gtsrb", "svhn", "dtd", "flowers102", "food101", "oxfordpets"], default="cifar10")
     p.add_argument('--patch_size', type=int, default=8)
     p.add_argument('--attribute_channels', type=int, default=3)
     p.add_argument('--mapping_method', type=str, default='ilm')
